@@ -1,8 +1,5 @@
 # Recommendation engine 
 
-- Written in Scala 
-- Utilizes cluster computing framework: Spark
-
 | Table of contents                                                                   |
 |-------------------------------------------------------------------------------------|
 | [Scala basics I - Datatypes & String formatting](1.-Datatypes-&-String-formatting)  |
